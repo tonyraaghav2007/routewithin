@@ -126,11 +126,11 @@
       title: 'Weekly Interactive Masterclasses',
       badge: 'Active Initiative',
       badgeSecondary: 'Wednesday',
-      description: 'Join Dimple Sandhu for live cohorts breaking down subconscious conflict loops, emotional triggers, and daily communication frameworks.',
+      description: 'Join Dimple Sandhu every Wednesday (4:30–5:30 PM IST) for a free live Zoom hour to feel heard, untangle what\'s weighing on you, and find your way back to yourself.',
       image: 'assets/golden_banner.jpg',
       imageAlt: 'RouteWithin Masterclass & Cohort Banner',
-      buttonPrimaryText: 'Register Free (Zoom) →',
-      buttonPrimaryAction: 'register:active-initiative',
+      buttonPrimaryText: 'View Wednesday Seminar →',
+      buttonPrimaryAction: 'wednesday-webinar.html',
       buttonSecondaryText: 'Free Assessment →',
       buttonSecondaryAction: 'assessment.html',
       catalogId: 'active-initiative',
@@ -409,6 +409,11 @@
       const secondaryAction = ev.buttonSecondaryAction || '';
 
       if (idx === 0) {
+        const isWednesday = catalogKey === 'active-initiative';
+        const cardHref = isWednesday ? 'wednesday-webinar.html' : ('product.html?id=' + encodeURIComponent(catalogKey));
+        const resolvedPrimaryAction = isWednesday ? 'wednesday-webinar.html' : primaryAction;
+        const resolvedPrimaryText = isWednesday ? 'View Wednesday Seminar →' : ev.buttonPrimaryText;
+
         let tagsHtml = '<div class="active-initiative-tags">';
         tagsHtml += '<span class="active-initiative-tag">' + escapeHtml(ev.badge || 'Active Initiative') + '</span>';
         if (ev.badgeSecondary) {
@@ -416,16 +421,16 @@
         }
         tagsHtml += '</div>';
 
-        html += '<div class="active-initiative-card reveal-scale">'
-          + '<div class="active-initiative-image">'
+        html += '<div class="active-initiative-card reveal-scale" style="cursor: pointer;" onclick="if(!event.target.closest(\'a,button\')){window.location.href=\'' + escapeHtml(cardHref) + '\';}">'
+          + '<a href="' + escapeHtml(cardHref) + '" class="active-initiative-image" style="display: flex;">'
           + '<img src="' + escapeHtml(ev.image) + '" alt="' + escapeHtml(ev.imageAlt || ev.title) + '" class="active-initiative-img">'
-          + '</div>'
+          + '</a>'
           + '<div class="active-initiative-content">'
           + tagsHtml
-          + '<h3 class="active-initiative-title">' + escapeHtml(ev.title) + '</h3>'
+          + '<h3 class="active-initiative-title"><a href="' + escapeHtml(cardHref) + '" style="color: inherit; text-decoration: none;">' + escapeHtml(ev.title) + '</a></h3>'
           + '<p class="active-initiative-desc">' + escapeHtml(ev.description) + '</p>'
           + '<div class="active-initiative-actions">'
-          + renderActionButton(ev.buttonPrimaryText, primaryAction, true, 'btn btn-hero-book btn-sm')
+          + renderActionButton(resolvedPrimaryText, resolvedPrimaryAction, true, 'btn btn-hero-book btn-sm')
           + renderActionButton(ev.buttonSecondaryText, secondaryAction, false, 'btn btn-secondary btn-sm')
           + '</div>'
           + '</div>'
@@ -500,7 +505,10 @@
     if (activeContainer && events.length > 0) {
       const ev0 = events[0];
       const catalogKey0 = ev0.catalogId || ev0.id;
-      const primaryAction0 = ev0.buttonPrimaryAction || ('register:' + catalogKey0);
+      const isWednesday0 = catalogKey0 === 'active-initiative';
+      const cardHref0 = isWednesday0 ? 'wednesday-webinar.html' : ('product.html?id=' + encodeURIComponent(catalogKey0));
+      const primaryAction0 = isWednesday0 ? 'wednesday-webinar.html' : (ev0.buttonPrimaryAction || ('register:' + catalogKey0));
+      const primaryText0 = isWednesday0 ? 'View Wednesday Seminar →' : ev0.buttonPrimaryText;
       const secondaryAction0 = ev0.buttonSecondaryAction || '';
 
       let tagsHtml = '<div class="active-initiative-tags">';
@@ -510,17 +518,19 @@
       }
       tagsHtml += '</div>';
 
-      activeContainer.innerHTML = '<div class="active-initiative-card reveal-scale">'
-        + '<div class="active-initiative-image">'
+      activeContainer.innerHTML = '<div class="active-initiative-card reveal-scale" style="cursor: pointer;" onclick="if(!event.target.closest(\'a,button\')){window.location.href=\'' + escapeHtml(cardHref0) + '\';}">'
+        + '<a href="' + escapeHtml(cardHref0) + '" class="active-initiative-image" style="display: flex;">'
         + '<img src="' + escapeHtml(ev0.image) + '" alt="' + escapeHtml(ev0.imageAlt || ev0.title) + '" class="active-initiative-img">'
-        + '</div>'
+        + '</a>'
         + '<div class="active-initiative-content">'
         + tagsHtml
-        + '<h3 class="active-initiative-title">' + escapeHtml(ev0.title) + '</h3>'
+        + '<h3 class="active-initiative-title"><a href="' + escapeHtml(cardHref0) + '" style="color: inherit; text-decoration: none;">' + escapeHtml(ev0.title) + '</a></h3>'
         + '<p class="active-initiative-desc">' + escapeHtml(ev0.description) + '</p>'
         + '<div class="active-initiative-actions">'
-        + renderActionButton(ev0.buttonPrimaryText, primaryAction0, true, 'btn btn-hero-book btn-sm')
-        + '<a href="product.html?id=' + encodeURIComponent(catalogKey0) + '" class="btn btn-secondary btn-sm">Full Details &amp; Highlights →</a>'
+        + renderActionButton(primaryText0, primaryAction0, true, 'btn btn-hero-book btn-sm')
+        + (isWednesday0
+            ? '<a href="assessment.html" class="btn btn-secondary btn-sm">Free Assessment →</a>'
+            : '<a href="product.html?id=' + encodeURIComponent(catalogKey0) + '" class="btn btn-secondary btn-sm">Full Details &amp; Highlights →</a>')
         + '</div>'
         + '</div>'
         + '</div>';

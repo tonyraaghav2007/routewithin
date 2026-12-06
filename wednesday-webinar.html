@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8B6F47">
+
+  <title>Wednesday Free Live Webinar — One Hour a Week, Just for You | RouteWithin</title>
+  <meta name="description" content="Every Wednesday from 4:30–5:30 PM IST, Life & Relationship Coach Dimple Sandhu goes live on Zoom (100% Free) to help women feel heard, untangle what's weighing on them, and find their way back to themselves.">
+  <meta name="keywords" content="Wednesday Live Webinar, Free Women's Webinar, Dimple Sandhu, RouteWithin, Life & Relationship Coach, Free Zoom Session">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One Hour a Week, Just for You — Free Wednesday Live Webinar | RouteWithin">
+  <meta property="og:description" content="Every Wednesday · 4:30–5:30 PM IST · Live on Zoom · 100% Free with Coach Dimple Sandhu.">
+  <meta property="og:image" content="assets/golden_banner.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Google Fonts & RouteWithin Design System -->
+  <link rel="stylesheet" href="styles.css?v=20261112a">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('routewithin_theme');
+      if (saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1365924428812836');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1365924428812836&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    /* ======================================================================
+       WEDNESDAY STANDALONE WEBINAR PAGE — INTIMATE EDITORIAL STYLES
+       ====================================================================== */
+    .wed-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: var(--bg-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.85rem 0;
+      transition: box-shadow 0.25s ease;
+    }
+
+    .wed-header.scrolled {
+      box-shadow: var(--shadow-md);
+    }
+
+    .wed-header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .wed-header-left {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .wed-back-link {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 0.4rem 0.85rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-brown);
+      transition: all 0.25s ease;
+    }
+
+    .wed-back-link:hover {
+      color: var(--text-heading);
+      border-color: var(--brown-primary);
+      background: rgba(139, 111, 71, 0.08);
+    }
+
+    .wed-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* 1. HERO */
+    .wed-hero {
+      position: relative;
+      padding: 4.5rem 0 4rem;
+      background:
+        radial-gradient(circle at 18% 15%, rgba(198, 123, 92, 0.14) 0%, transparent 48%),
+        radial-gradient(circle at 85% 80%, rgba(139, 111, 71, 0.14) 0%, transparent 45%),
+        var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      text-align: center;
+    }
+
+    .wed-hero-box {
+      max-width: 48rem;
+      margin: 0 auto;
+    }
+
+    .wed-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      background: rgba(198, 123, 92, 0.12);
+      border: 1px solid rgba(198, 123, 92, 0.28);
+      padding: 0.42rem 1rem;
+      border-radius: 9999px;
+      margin-bottom: 1.5rem;
+    }
+
+    .wed-hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      color: var(--text-heading);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    .wed-hero-sub {
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+      color: var(--text-secondary);
+      line-height: 1.72;
+      max-width: 41rem;
+      margin: 0 auto 1.75rem;
+    }
+
+    .wed-details-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.55rem 0.85rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-brown);
+      box-shadow: var(--shadow-sm);
+      padding: 0.7rem 1.35rem;
+      border-radius: 9999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-heading);
+      margin-bottom: 2rem;
+    }
+
+    .wed-details-dot {
+      color: var(--terracotta);
+      font-weight: 800;
+    }
+
+    .wed-hero-cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .wed-hero-note {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      max-width: 32rem;
+      margin: 0;
+    }
+
+    /* 2. THIS WEDNESDAY (WEEKLY SWAPPABLE BLOCK) */
+    .wed-section {
+      padding: 4.5rem 0;
+    }
+
+    .wed-section--base {
+      background: var(--bg-base);
+    }
+
+    .wed-section--surface {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .wed-this-week-card {
+      max-width: 56rem;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border-radius: 1.75rem;
+      border: 1px solid rgba(139, 111, 71, 0.24);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+    }
+
+    .wed-this-week-main {
+      padding: 2.75rem 2.5rem;
+    }
+
+    .wed-week-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #8C6A0A;
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid rgba(212, 175, 55, 0.38);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      margin-bottom: 1.15rem;
+    }
+
+    [data-theme="dark"] .wed-week-label {
+      color: #F2D377;
+    }
+
+    .wed-topic-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      color: var(--text-heading);
+      line-height: 1.2;
+      margin-bottom: 0.85rem;
+    }
+
+    .wed-topic-one-liner {
+      font-size: 1.06rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 1.75rem;
+    }
+
+    .wed-takeaways-heading {
+      font-size: 0.84rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brown-primary);
+      margin-bottom: 0.85rem;
+    }
+
+    .wed-takeaways-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .wed-takeaways-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.98rem;
+      color: var(--text-heading);
+      line-height: 1.55;
+    }
+
+    .wed-check-badge {
+      width: 1.35rem;
+      height: 1.35rem;
+      border-radius: 50%;
+      background: rgba(107, 142, 107, 0.18);
+      color: #3B6B3B;
+      font-weight: 800;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    [data-theme="dark"] .wed-check-badge {
+      color: #9ED09E;
+    }
+
+    .wed-this-week-side {
+      background: linear-gradient(160deg, #232B22 0%, #3D2B1F 100%);
+      color: #FAF5EF;
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .wed-side-poster {
+      border-radius: 1rem;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      aspect-ratio: 16 / 10;
+    }
+
+    .wed-side-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .wed-side-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.9rem;
+      color: rgba(250, 245, 239, 0.88);
+    }
+
+    .wed-side-meta div {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .wed-side-meta span:first-child {
+      color: rgba(250, 245, 239, 0.65);
+    }
+
+    /* SECTION HEADERS */
+    .wed-section-head {
+      text-align: center;
+      max-width: 44rem;
+      margin: 0 auto 3rem;
+    }
+
+    .wed-section-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--terracotta);
+      background: rgba(198, 123, 92, 0.12);
+      padding: 0.32rem 0.85rem;
+      border-radius: 9999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .wed-section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.85rem, 3.4vw, 2.55rem);
+      color: var(--text-heading);
+      line-height: 1.2;
+      margin-bottom: 0.65rem;
+    }
+
+    .wed-section-sub {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* 3. WHO IT'S FOR */
+    .wed-for-wrap {
+      max-width: 46rem;
+      margin: 0 auto;
+    }
+
+    .wed-for-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .wed-for-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.15rem 1.4rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-brown);
+      border-radius: 1rem;
+      box-shadow: var(--shadow-sm);
+      font-size: 1.04rem;
+      color: var(--text-heading);
+      line-height: 1.5;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .wed-for-item:hover {
+      transform: translateX(4px);
+      border-color: var(--brown-primary);
+    }
+
+    .wed-for-bullet {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background: rgba(198, 123, 92, 0.14);
+      color: var(--terracotta);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .wed-for-closing {
+      text-align: center;
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: 1.35rem;
+      color: var(--brown-primary);
+      padding: 1.35rem 1.5rem;
+      background: rgba(139, 111, 71, 0.08);
+      border-radius: 1rem;
+      border: 1px solid rgba(139, 111, 71, 0.18);
+    }
+
+    /* 4. WHAT HAPPENS IN THE HOUR */
+    .wed-hour-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      max-width: 58rem;
+      margin: 0 auto;
+    }
+
+    .wed-hour-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-brown);
+      border-radius: 1.35rem;
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .wed-hour-num {
+      font-family: var(--font-heading);
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      line-height: 1;
+    }
+
+    .wed-hour-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.32rem;
+      color: var(--text-heading);
+      margin: 0;
+    }
+
+    .wed-hour-card p {
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* 5. MEET DIMPLE */
+    .wed-coach-card {
+      max-width: 60rem;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border-radius: 1.75rem;
+      border: 1px solid var(--border-brown);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      align-items: stretch;
+    }
+
+    .wed-coach-media {
+      background: rgba(237, 228, 216, 0.55);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 1.75rem 1.25rem 0;
+      min-height: 24rem;
+    }
+
+    [data-theme="dark"] .wed-coach-media {
+      background: rgba(61, 43, 31, 0.35);
+    }
+
+    .wed-coach-media img {
+      max-height: 25rem;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .wed-coach-body {
+      padding: 2.75rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.1rem;
+    }
+
+    .wed-coach-creds {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--brown-primary);
+      background: rgba(139, 111, 71, 0.1);
+      padding: 0.45rem 0.9rem;
+      border-radius: 0.5rem;
+      align-self: flex-start;
+    }
+
+    .wed-coach-quote {
+      border-left: 3px solid var(--terracotta);
+      padding-left: 1rem;
+      margin: 0.25rem 0;
+      font-style: italic;
+      color: var(--text-heading);
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+
+    .wed-coach-signature {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--brown-primary);
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* 6. WHAT WOMEN SAY */
+    .wed-testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 62rem;
+      margin: 0 auto;
+    }
+
+    .wed-quote-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-brown);
+      border-radius: 1.35rem;
+      padding: 2rem 1.75rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .wed-quote-stars {
+      color: #D4956E;
+      font-size: 0.95rem;
+      letter-spacing: 0.1em;
+    }
+
+    .wed-quote-text {
+      font-family: var(--font-heading);
+      font-size: 1.08rem;
+      font-style: italic;
+      color: var(--text-heading);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .wed-quote-author {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--brown-primary);
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* 7. HOW TO JOIN */
+    .wed-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 58rem;
+      margin: 0 auto;
+    }
+
+    .wed-step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-brown);
+      border-radius: 1.35rem;
+      padding: 2rem 1.65rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .wed-step-num {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #8B6F47 0%, #5C3D2E 100%);
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .wed-step-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      color: var(--text-heading);
+      margin-bottom: 0.5rem;
+    }
+
+    .wed-step-card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* 8. FAQ */
+    .wed-faq-list {
+      max-width: 48rem;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .wed-faq-item {
+      background: var(--bg-card);
+      border-radius: 1rem;
+      padding: 1.2rem 1.5rem;
+      border: 1px solid var(--border-brown);
+      cursor: pointer;
+    }
+
+    .wed-faq-item summary {
+      font-family: var(--font-heading);
+      font-size: 1.12rem;
+      color: var(--text-heading);
+      font-weight: 600;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .wed-faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .wed-faq-plus {
+      font-size: 1.3rem;
+      color: var(--brown-primary);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .wed-faq-item[open] .wed-faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .wed-faq-item p {
+      margin: 0.75rem 0 0;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* 9. FINAL CTA BAND */
+    .wed-final-cta {
+      padding: 4.5rem 0;
+      background: #232B22;
+      color: #FAF5EF;
+      text-align: center;
+    }
+
+    .wed-final-cta h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      color: #FAF5EF;
+      margin-bottom: 0.75rem;
+    }
+
+    .wed-final-cta p {
+      font-size: 1.08rem;
+      color: #E8A88C;
+      margin-bottom: 1.75rem;
+      font-weight: 500;
+    }
+
+    /* 10 & 11. REGISTRATION & INLINE THANK-YOU SCREEN */
+    .wed-reg-wrap {
+      max-width: 38rem;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid rgba(139, 111, 71, 0.25);
+      border-radius: 1.75rem;
+      padding: 2.75rem 2.5rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .wed-reg-title {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      color: var(--text-heading);
+      margin-bottom: 0.4rem;
+      text-align: center;
+    }
+
+    .wed-reg-sub {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      text-align: center;
+      margin-bottom: 1.75rem;
+    }
+
+    .wed-thankyou-panel {
+      display: none;
+      text-align: center;
+      padding: 1rem 0.5rem;
+    }
+
+    .wed-thankyou-panel.is-visible {
+      display: block;
+      animation: fadeInScale 0.35s ease;
+    }
+
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: translateY(8px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .wed-thankyou-title {
+      font-family: var(--font-heading);
+      font-size: 2.25rem;
+      color: var(--text-heading);
+      margin-bottom: 0.75rem;
+    }
+
+    .wed-thankyou-body {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      max-width: 28rem;
+      margin: 0 auto 1.75rem;
+    }
+
+    .wed-thankyou-small {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--brown-primary);
+      margin-top: 1.25rem;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 860px) {
+      .wed-this-week-card,
+      .wed-coach-card {
+        grid-template-columns: 1fr;
+      }
+      .wed-hour-grid,
+      .wed-testimonials-grid,
+      .wed-steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .wed-this-week-main,
+      .wed-coach-body,
+      .wed-reg-wrap {
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .wed-back-link {
+        display: none;
+      }
+      .wed-details-pill {
+        border-radius: 1rem;
+        padding: 0.75rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STANDALONE LANDING HEADER -->
+  <header class="wed-header" id="mainNavbar">
+    <div class="container wed-header-inner">
+      <div class="wed-header-left">
+        <a href="index.html" class="brand-logo" aria-label="RouteWithin Homepage">
+          <img src="assets/rw_logo.png" alt="RouteWithin - Life & Relationship Coach" class="brand-logo-img">
+        </a>
+        <a href="events.html" class="wed-back-link">← All Free Events</a>
+      </div>
+
+      <div class="wed-header-actions">
+        <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Switch between dark and light mode" title="Switch between dark and light mode">
+          <span class="theme-icon-container">
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+        <a href="#register-wednesday" class="btn btn-hero-book btn-sm">Save My Free Seat →</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="wed-hero">
+      <div class="container">
+        <div class="wed-hero-box reveal-on-scroll">
+          <div class="wed-eyebrow">
+            <span class="webinar-flag-pulse"></span>
+            <span>FREE LIVE WEBINAR · EVERY WEDNESDAY</span>
+          </div>
+
+          <h1 class="wed-hero-title">
+            One hour a week, just for you.
+          </h1>
+
+          <p class="wed-hero-sub">
+            Every Wednesday, Life &amp; Relationship Coach <strong>Dimple Sandhu</strong> goes live to help women feel heard, untangle what's weighing on them, and find their way back to themselves.
+          </p>
+
+          <div class="wed-details-pill" aria-label="Webinar Schedule and Admission">
+            <span>Every Wednesday</span>
+            <span class="wed-details-dot">·</span>
+            <span>4:30–5:30 PM IST</span>
+            <span class="wed-details-dot">·</span>
+            <span>Live on Zoom</span>
+            <span class="wed-details-dot">·</span>
+            <span style="color: #2E7D32;">100% Free</span>
+          </div>
+
+          <div class="wed-hero-cta-wrap">
+            <a href="#register-wednesday" class="btn btn-hero-book btn-lg">Save My Free Seat →</a>
+            <p class="wed-hero-note">
+              The Zoom link is shared only in our WhatsApp community after you register.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. THIS WEDNESDAY (THE ONLY BLOCK THAT CHANGES EACH WEEK) -->
+    <section class="wed-section wed-section--base" id="this-wednesday">
+      <div class="container">
+        <div class="wed-this-week-card reveal-scale">
+          <div class="wed-this-week-main">
+            <div class="wed-week-label" id="wedWeekLabel">
+              <span class="webinar-flag-pulse"></span>
+              <span>THIS WEDNESDAY · <span id="wedDateText">DEC 9, 2026</span></span>
+            </div>
+
+            <h2 class="wed-topic-title" id="wedTopicTitle">
+              A Lifetime Cage in Other's Mind
+            </h2>
+
+            <p class="wed-topic-one-liner" id="wedTopicOneLiner">
+              Why "log kya kahenge" stops us from living, and how to step out of it.
+            </p>
+
+            <div class="wed-takeaways-heading">You'll walk away with:</div>
+            <ul class="wed-takeaways-list" id="wedTakeawaysList">
+              <li>
+                <span class="wed-check-badge">✓</span>
+                <span>Spot where "log kya kahenge" quietly decides what you say, choose, or hold back.</span>
+              </li>
+              <li>
+                <span class="wed-check-badge">✓</span>
+                <span>Separate genuine care for your family from living in fear of other people's opinions.</span>
+              </li>
+              <li>
+                <span class="wed-check-badge">✓</span>
+                <span>One practical shift you can use this week to voice what matters to you without guilt.</span>
+              </li>
+            </ul>
+
+            <a href="#register-wednesday" class="btn btn-hero-book btn-md">Join This Wednesday →</a>
+          </div>
+
+          <aside class="wed-this-week-side" aria-label="Wednesday Session Snapshot">
+            <div class="wed-side-poster">
+              <img src="assets/golden_banner.jpg" alt="RouteWithin Wednesday Live Webinar with Dimple Sandhu">
+            </div>
+
+            <div class="wed-side-meta">
+              <div><span>Day</span><strong>Every Wednesday</strong></div>
+              <div><span>Next Session</span><strong id="wedSideDateText">Dec 9, 2026</strong></div>
+              <div><span>Time</span><strong>4:30–5:30 PM IST</strong></div>
+              <div><span>Venue</span><strong>Live on Zoom</strong></div>
+              <div><span>Fee</span><strong style="color: #9EE49E;">100% Free</strong></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHO IT'S FOR -->
+    <section class="wed-section wed-section--surface" id="who-its-for">
+      <div class="container">
+        <div class="wed-section-head reveal-on-scroll">
+          <span class="wed-section-kicker">Who It's For</span>
+          <h2 class="wed-section-title">This hour is for you if…</h2>
+        </div>
+
+        <div class="wed-for-wrap reveal-on-scroll">
+          <div class="wed-for-list">
+            <div class="wed-for-item">
+              <span class="wed-for-bullet">•</span>
+              <span>You give your all to everyone at home, and still feel unheard.</span>
+            </div>
+            <div class="wed-for-item">
+              <span class="wed-for-bullet">•</span>
+              <span>You've stopped putting yourself first, and you miss who you used to be.</span>
+            </div>
+            <div class="wed-for-item">
+              <span class="wed-for-bullet">•</span>
+              <span>There's distance in your relationship that no one talks about.</span>
+            </div>
+            <div class="wed-for-item">
+              <span class="wed-for-bullet">•</span>
+              <span>You carry feelings you've never said out loud.</span>
+            </div>
+            <div class="wed-for-item">
+              <span class="wed-for-bullet">•</span>
+              <span>You keep thinking "log kya kahenge" before doing what you want.</span>
+            </div>
+          </div>
+
+          <div class="wed-for-closing">
+            If even one of these feels familiar, Wednesday is your hour.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHAT HAPPENS IN THE HOUR -->
+    <section class="wed-section wed-section--base" id="what-happens">
+      <div class="container">
+        <div class="wed-section-head reveal-on-scroll">
+          <span class="wed-section-kicker">What Happens In The Hour</span>
+          <h2 class="wed-section-title">Not a lecture. A real conversation.</h2>
+        </div>
+
+        <div class="wed-hour-grid">
+          <div class="wed-hour-card reveal-on-scroll">
+            <div class="wed-hour-num">01</div>
+            <h3>A real topic every week</h3>
+            <p>Relationships, self-worth, emotions, family and the patterns that keep us stuck.</p>
+          </div>
+
+          <div class="wed-hour-card reveal-on-scroll">
+            <div class="wed-hour-num">02</div>
+            <h3>A live practice</h3>
+            <p>A short guided exercise you do with Dimple during the session, often built around gratitude, her signature practice.</p>
+          </div>
+
+          <div class="wed-hour-card reveal-on-scroll">
+            <div class="wed-hour-num">03</div>
+            <h3>Your questions answered</h3>
+            <p>Open Q&amp;A at the end. Ask what you've never been able to ask anyone.</p>
+          </div>
+
+          <div class="wed-hour-card reveal-on-scroll">
+            <div class="wed-hour-num">04</div>
+            <h3>A safe space</h3>
+            <p>No judgement, no pressure. Camera on or off, your choice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MEET DIMPLE -->
+    <section class="wed-section wed-section--surface" id="meet-dimple">
+      <div class="container">
+        <div class="wed-coach-card reveal-on-scroll">
+          <div class="wed-coach-media">
+            <img src="assets/dimple_sandhu.png" alt="Dimple Sandhu — Life & Relationship Coach and Founder of RouteWithin">
+          </div>
+
+          <div class="wed-coach-body">
+            <span class="wed-section-kicker" style="align-self: flex-start; margin-bottom: 0;">Meet Dimple</span>
+            <h2 class="wed-section-title" style="margin-bottom: 0.25rem; text-align: left;">
+              Meet your coach, Dimple Sandhu
+            </h2>
+
+            <span class="wed-coach-creds">
+              Certified Life &amp; Relationship Coach · NLP Alignment Coach · Founder of RouteWithin
+            </span>
+
+            <p style="font-size: 1rem; color: var(--text-secondary); line-height: 1.7; margin: 0;">
+              Dimple Sandhu is a Life &amp; Relationship Coach and the founder of RouteWithin, a safe space for clarity, confidence, courage and inner happiness. She works with women who give everything to the people around them, and helps them feel heard again, starting with themselves.
+            </p>
+
+            <blockquote class="wed-coach-quote">
+              “I created RouteWithin because I've seen how overwhelming and lonely relationship challenges can feel. When communication breaks down, we often look outside for answers — but true alignment begins from the inside out.”
+            </blockquote>
+
+            <div class="wed-coach-signature">
+              "Every woman deserves guidance. Because you matter." — Dimple
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHAT WOMEN SAY -->
+    <section class="wed-section wed-section--base" id="what-women-say">
+      <div class="container">
+        <div class="wed-section-head reveal-on-scroll">
+          <span class="wed-section-kicker">What Women Say</span>
+          <h2 class="wed-section-title">From women who've sat in on Wednesdays</h2>
+        </div>
+
+        <div class="wed-testimonials-grid">
+          <article class="wed-quote-card reveal-on-scroll">
+            <div>
+              <div class="wed-quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="wed-quote-text" style="margin-top: 0.85rem;">
+                "Attended one Wednesday out of curiosity and felt an instant sense of relief. Best 60 minutes of my week!"
+              </p>
+            </div>
+            <div class="wed-quote-author">— Ritika M., Delhi</div>
+          </article>
+
+          <article class="wed-quote-card reveal-on-scroll">
+            <div>
+              <div class="wed-quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="wed-quote-text" style="margin-top: 0.85rem;">
+                "Love that it's interactive and grounded — no fluff, just honest practical wisdom."
+              </p>
+            </div>
+            <div class="wed-quote-author">— Shalini G., Kolkata</div>
+          </article>
+
+          <article class="wed-quote-card reveal-on-scroll">
+            <div>
+              <div class="wed-quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="wed-quote-text" style="margin-top: 0.85rem;">
+                "Every Wednesday feels like hitting the emotional reset button."
+              </p>
+            </div>
+            <div class="wed-quote-author">— Neha K., Surat</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. HOW TO JOIN -->
+    <section class="wed-section wed-section--surface" id="how-to-join">
+      <div class="container">
+        <div class="wed-section-head reveal-on-scroll">
+          <span class="wed-section-kicker">How To Join</span>
+          <h2 class="wed-section-title">Joining takes 30 seconds</h2>
+        </div>
+
+        <div class="wed-steps-grid">
+          <div class="wed-step-card reveal-on-scroll">
+            <div class="wed-step-num">1</div>
+            <h3>Register</h3>
+            <p>Fill in the short form on this page.</p>
+          </div>
+
+          <div class="wed-step-card reveal-on-scroll">
+            <div class="wed-step-num">2</div>
+            <h3>Join the WhatsApp community</h3>
+            <p>The link appears right after you register.</p>
+          </div>
+
+          <div class="wed-step-card reveal-on-scroll">
+            <div class="wed-step-num">3</div>
+            <h3>Get your Zoom link</h3>
+            <p>We send it in WhatsApp before the session, along with a reminder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="wed-section wed-section--base" id="faq">
+      <div class="container">
+        <div class="wed-section-head reveal-on-scroll">
+          <span class="wed-section-kicker">FAQ</span>
+          <h2 class="wed-section-title">Common Questions</h2>
+        </div>
+
+        <div class="wed-faq-list">
+          <details class="wed-faq-item reveal-on-scroll" open>
+            <summary>
+              <span>Is it really free?</span>
+              <span class="wed-faq-plus">+</span>
+            </summary>
+            <p>Yes, completely. No card needed.</p>
+          </details>
+
+          <details class="wed-faq-item reveal-on-scroll">
+            <summary>
+              <span>Do I need to switch my camera on?</span>
+              <span class="wed-faq-plus">+</span>
+            </summary>
+            <p>No. Join however you're comfortable.</p>
+          </details>
+
+          <details class="wed-faq-item reveal-on-scroll">
+            <summary>
+              <span>What if I miss a Wednesday?</span>
+              <span class="wed-faq-plus">+</span>
+            </summary>
+            <p>There's a new session every week. Stay in the WhatsApp community and you'll get the next invite.</p>
+          </details>
+
+          <details class="wed-faq-item reveal-on-scroll">
+            <summary>
+              <span>Is it in Hindi or English?</span>
+              <span class="wed-faq-plus">+</span>
+            </summary>
+            <p>Both. Dimple speaks in easy Hinglish.</p>
+          </details>
+
+          <details class="wed-faq-item reveal-on-scroll">
+            <summary>
+              <span>Will my questions stay private?</span>
+              <span class="wed-faq-plus">+</span>
+            </summary>
+            <p>Yes. Ask in the chat, or message the team privately if you'd prefer.</p>
+          </details>
+
+          <details class="wed-faq-item reveal-on-scroll">
+            <summary>
+              <span>Is this therapy?</span>
+              <span class="wed-faq-plus">+</span>
+            </summary>
+            <p>No. This is coaching and guidance. If you're going through a crisis, please reach out to a qualified mental health professional.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FINAL CALL TO ACTION -->
+    <section class="wed-final-cta">
+      <div class="container reveal-on-scroll">
+        <h2>Give yourself one hour this Wednesday.</h2>
+        <p>Free · Live on Zoom · 4:30–5:30 PM IST</p>
+        <a href="#register-wednesday" class="btn btn-hero-book btn-lg">Register Free Now →</a>
+      </div>
+    </section>
+
+    <!-- 10. REGISTRATION FORM & 11. THANK-YOU SCREEN -->
+    <section class="wed-section wed-section--surface" id="register-wednesday">
+      <div class="container">
+        <div class="wed-reg-wrap reveal-scale">
+
+          <!-- 10. REGISTRATION FORM -->
+          <div id="wedRegFormPanel">
+            <h2 class="wed-reg-title">Save your free seat</h2>
+            <p class="wed-reg-sub">
+              Every Wednesday · 4:30–5:30 PM IST · Live on Zoom
+            </p>
+
+            <form id="wednesdayRegForm" novalidate>
+              <div class="reg-form-group">
+                <label for="wedRegName" class="reg-form-label">Full Name <span style="color: #C67B5C;">*</span></label>
+                <input type="text" id="wedRegName" name="name" class="reg-form-input" placeholder="e.g. Priya Sharma" required autocomplete="name">
+                <span class="field-error" id="wedNameError" style="display:none; color: #C67B5C; font-size: 0.78rem; margin-top: 0.25rem;">Please enter your full name.</span>
+              </div>
+
+              <div class="reg-form-group">
+                <label for="wedRegPhone" class="reg-form-label">WhatsApp Number (with country code) <span style="color: #C67B5C;">*</span></label>
+                <input type="tel" id="wedRegPhone" name="phone" class="reg-form-input" placeholder="+91 98765 43210" required autocomplete="tel">
+                <span class="field-error" id="wedPhoneError" style="display:none; color: #C67B5C; font-size: 0.78rem; margin-top: 0.25rem;">Please enter a valid WhatsApp number with country code.</span>
+              </div>
+
+              <div class="reg-form-group">
+                <label for="wedRegEmail" class="reg-form-label">Email <span style="color: #C67B5C;">*</span></label>
+                <input type="email" id="wedRegEmail" name="email" class="reg-form-input" placeholder="e.g. priya@example.com" required autocomplete="email">
+                <span class="field-error" id="wedEmailError" style="display:none; color: #C67B5C; font-size: 0.78rem; margin-top: 0.25rem;">Please enter a valid email address.</span>
+              </div>
+
+              <div class="reg-form-group">
+                <label for="wedRegCity" class="reg-form-label">City <span style="color: #C67B5C;">*</span></label>
+                <input type="text" id="wedRegCity" name="city" class="reg-form-input" placeholder="e.g. Delhi" required>
+                <span class="field-error" id="wedCityError" style="display:none; color: #C67B5C; font-size: 0.78rem; margin-top: 0.25rem;">Please enter your city.</span>
+              </div>
+
+              <div class="reg-form-group" style="display: flex; align-items: flex-start; gap: 0.65rem; margin-top: 1rem;">
+                <input type="checkbox" id="wedRegCommit" required checked style="margin-top: 0.2rem; accent-color: #8B6F47; width: 1.1rem; height: 1.1rem; flex-shrink: 0;">
+                <label for="wedRegCommit" style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.45; cursor: pointer;">
+                  I'll join the WhatsApp community to receive the Zoom link.
+                </label>
+              </div>
+              <span class="field-error" id="wedCommitError" style="display:none; color: #C67B5C; font-size: 0.78rem; margin-top: -0.5rem; margin-bottom: 0.75rem;">Please tick the box to confirm joining the WhatsApp community for the Zoom link.</span>
+
+              <button type="submit" class="reg-btn-submit" id="wedSubmitBtn">
+                Register for Wednesday →
+              </button>
+
+              <p style="font-size: 0.76rem; color: var(--text-muted); text-align: center; margin-top: 0.85rem; margin-bottom: 0;">
+                🔒 100% Free &amp; Confidential. No card needed. No spam.
+              </p>
+            </form>
+          </div>
+
+          <!-- 11. THANK-YOU SCREEN -->
+          <div id="wedThankYouPanel" class="wed-thankyou-panel" role="status" aria-live="polite">
+            <div class="thankyou-icon-wrap" aria-hidden="true" style="margin: 0 auto 1.25rem;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+
+            <h2 class="wed-thankyou-title" id="wedThankYouTitle">You're in! 🎉</h2>
+
+            <p class="wed-thankyou-body">
+              One last step: join our WhatsApp community. That's where your Zoom link and reminders arrive.
+            </p>
+
+            <a href="https://chat.whatsapp.com/Fc81XFO5SPgEh1IOyou7V5?s=cl&p=a&mlu=4&ilr=4" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-giant" id="wedWhatsAppBtn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.586-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.106.005.249-.04.39.299.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.302c-.087.087-.179.181-.077.355.101.174.449.741.964 1.2 1.348 1.203 1.637 1.26 1.869 1.376.231.116.368.101.505-.058.137-.159.588-.686.745-.921.157-.235.314-.197.527-.118.213.079 1.353.638 1.584.754.231.116.386.173.442.27.056.097.056.563-.088.968zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.435 5.176L2 22l4.982-1.398A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+              </svg>
+              <span>Join WhatsApp Community →</span>
+            </a>
+
+            <p class="wed-thankyou-small">See you on Wednesday at 4:30 PM IST.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="RouteWithin Homepage">
+            <img src="assets/rw_logo_light.png" alt="RouteWithin - Life & Relationship Coach" class="brand-logo-img">
+          </a>
+          <p class="footer-bio">
+            A safe space for clarity, confidence, courage and inner happiness — helping women feel heard again, starting with themselves.
+          </p>
+          <div style="margin-top: 0.875rem; font-size: 0.88rem; color: rgba(250, 245, 239, 0.7); display: flex; flex-direction: column; gap: 0.375rem;">
+            <div>📞 +91 987 225 0153</div>
+            <div>✉️ ddimples736@gmail.com</div>
+            <div>📍 Bharat</div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <ul class="footer-links-row">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="events.html">Free Events</a></li>
+            <li><a href="wednesday-webinar.html">Wednesday Webinar</a></li>
+            <li><a href="assessment.html">Assessment</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 RouteWithin. All rights reserved. Empowering lives through mindful relationship coaching.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=20261125a"></script>
+  <script>
+    (function() {
+      'use strict';
+
+      // =========================================================================
+      // WEEKLY SWAPPABLE BLOCK ("THIS WEDNESDAY")
+      // Only this config object needs updating each week.
+      // Leave `dateOverride: ''` to auto-display the upcoming Wednesday's date.
+      // =========================================================================
+      const THIS_WEDNESDAY = {
+        dateOverride: '',
+        topicTitle: "A Lifetime Cage in Other's Mind",
+        oneLiner: 'Why "log kya kahenge" stops us from living, and how to step out of it.',
+        takeaways: [
+          'Spot where "log kya kahenge" quietly decides what you say, choose, or hold back.',
+          "Separate genuine care for your family from living in fear of other people's opinions.",
+          'One practical shift you can use this week to voice what matters to you without guilt.'
+        ]
+      };
+
+      function getNextWednesdayLabel() {
+        if (THIS_WEDNESDAY.dateOverride && THIS_WEDNESDAY.dateOverride.trim()) {
+          return THIS_WEDNESDAY.dateOverride.trim();
+        }
+        const now = new Date();
+        // Wednesday is day 3 (0 = Sun ... 6 = Sat)
+        const day = now.getDay();
+        const daysUntilWed = (3 - day + 7) % 7;
+        const nextWed = new Date(now);
+        nextWed.setDate(now.getDate() + daysUntilWed);
+        return nextWed.toLocaleDateString('en-US', {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric'
+        });
+      }
+
+      // Populate "This Wednesday" block
+      const formattedDate = getNextWednesdayLabel();
+      const dateTextEl = document.getElementById('wedDateText');
+      const sideDateTextEl = document.getElementById('wedSideDateText');
+      const topicTitleEl = document.getElementById('wedTopicTitle');
+      const oneLinerEl = document.getElementById('wedTopicOneLiner');
+      const takeawaysListEl = document.getElementById('wedTakeawaysList');
+
+      if (dateTextEl) dateTextEl.textContent = formattedDate.toUpperCase();
+      if (sideDateTextEl) sideDateTextEl.textContent = formattedDate;
+      if (topicTitleEl) topicTitleEl.textContent = THIS_WEDNESDAY.topicTitle;
+      if (oneLinerEl) oneLinerEl.textContent = THIS_WEDNESDAY.oneLiner;
+      if (takeawaysListEl && Array.isArray(THIS_WEDNESDAY.takeaways)) {
+        takeawaysListEl.innerHTML = '';
+        THIS_WEDNESDAY.takeaways.forEach(function(item) {
+          const li = document.createElement('li');
+          const badge = document.createElement('span');
+          badge.className = 'wed-check-badge';
+          badge.textContent = '✓';
+          const text = document.createElement('span');
+          text.textContent = item;
+          li.appendChild(badge);
+          li.appendChild(text);
+          takeawaysListEl.appendChild(li);
+        });
+      }
+
+      // Real-time error dismissal
+      [
+        ['wedRegName', 'wedNameError'],
+        ['wedRegPhone', 'wedPhoneError'],
+        ['wedRegEmail', 'wedEmailError'],
+        ['wedRegCity', 'wedCityError']
+      ].forEach(function(pair) {
+        const input = document.getElementById(pair[0]);
+        const err = document.getElementById(pair[1]);
+        if (input && err) {
+          input.addEventListener('input', function() {
+            err.style.display = 'none';
+          });
+        }
+      });
+
+      const commitInput = document.getElementById('wedRegCommit');
+      const commitErr = document.getElementById('wedCommitError');
+      if (commitInput && commitErr) {
+        commitInput.addEventListener('change', function() {
+          if (commitInput.checked) commitErr.style.display = 'none';
+        });
+      }
+
+      // Registration form submission -> sync to Google Sheets & reveal Section 11 Thank-you screen
+      const form = document.getElementById('wednesdayRegForm');
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+
+          const nameInput = document.getElementById('wedRegName');
+          const phoneInput = document.getElementById('wedRegPhone');
+          const emailInput = document.getElementById('wedRegEmail');
+          const cityInput = document.getElementById('wedRegCity');
+
+          let isValid = true;
+
+          if (!nameInput.value.trim()) {
+            document.getElementById('wedNameError').style.display = 'block';
+            isValid = false;
+          } else {
+            document.getElementById('wedNameError').style.display = 'none';
+          }
+
+          if (phoneInput.value.trim().length < 7) {
+            document.getElementById('wedPhoneError').style.display = 'block';
+            isValid = false;
+          } else {
+            document.getElementById('wedPhoneError').style.display = 'none';
+          }
+
+          const cleanEmail = emailInput.value.trim().replace(/[\u200B-\u200D\uFEFF]/g, '');
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
+          if (!emailRegex.test(cleanEmail)) {
+            document.getElementById('wedEmailError').style.display = 'block';
+            isValid = false;
+          } else {
+            document.getElementById('wedEmailError').style.display = 'none';
+          }
+
+          if (!cityInput.value.trim()) {
+            document.getElementById('wedCityError').style.display = 'block';
+            isValid = false;
+          } else {
+            document.getElementById('wedCityError').style.display = 'none';
+          }
+
+          if (!commitInput.checked) {
+            if (commitErr) commitErr.style.display = 'block';
+            isValid = false;
+          } else if (commitErr) {
+            commitErr.style.display = 'none';
+          }
+
+          if (!isValid) return;
+
+          const submitBtn = document.getElementById('wedSubmitBtn');
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Saving Your Free Seat...';
+
+          const leadData = {
+            name: nameInput.value.trim(),
+            email: cleanEmail.toLowerCase(),
+            phone: phoneInput.value.trim(),
+            city: cityInput.value.trim(),
+            challenge: 'Wednesday Webinar: ' + THIS_WEDNESDAY.topicTitle,
+            course: 'Wednesday Free Live Webinar (' + formattedDate + ')',
+            type: 'Free Pro Bono',
+            paymentStatus: 'Free',
+            sourcePage: 'wednesday-webinar.html'
+          };
+
+          if (typeof window.registerWebinarLead === 'function') {
+            window.registerWebinarLead(leadData);
+          } else {
+            try {
+              const list = JSON.parse(localStorage.getItem('routewithin_webinar_registrations') || '[]');
+              leadData.id = 'REG-' + Date.now().toString(36).toUpperCase();
+              leadData.registeredAt = new Date().toISOString();
+              list.unshift(leadData);
+              localStorage.setItem('routewithin_webinar_registrations', JSON.stringify(list));
+            } catch (err) {}
+          }
+
+          try {
+            sessionStorage.setItem('rw_latest_registrant', JSON.stringify(leadData));
+          } catch (err) {}
+
+          if (typeof window.fbq === 'function') {
+            try {
+              window.fbq('track', 'Lead', { content_name: leadData.course });
+            } catch (err) {}
+          }
+
+          // Transition smoothly to Section 11 Thank-You Screen
+          setTimeout(function() {
+            const formPanel = document.getElementById('wedRegFormPanel');
+            const thankYouPanel = document.getElementById('wedThankYouPanel');
+            if (formPanel) formPanel.style.display = 'none';
+            if (thankYouPanel) thankYouPanel.classList.add('is-visible');
+            const regSec = document.getElementById('register-wednesday');
+            if (regSec) {
+              regSec.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+          }, 180);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
