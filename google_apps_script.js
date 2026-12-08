@@ -60,7 +60,8 @@ const HEADERS = {
     'City / Location',
     'Life Challenge / Focus',
     'Source Page',
-    'Status'
+    'Status',
+    'Gender'
   ],
   // Consumer Name placed prominently in Column C
   PAID: [
@@ -76,7 +77,8 @@ const HEADERS = {
     'City / Location',
     'Life Challenge / Focus',
     'Source Page',
-    'Status'
+    'Status',
+    'Gender'
   ],
   // Aggregated analytics ONLY (No individual consumer names)
   COURSE_SALES: [
@@ -205,7 +207,8 @@ function logFreeRegistration(data) {
     data.city || '',
     data.challenge || '',
     data.sourcePage || 'webinar-register.html',
-    'Registered'
+    'Registered',
+    data.gender || ''
   ];
 
   sheet.appendRow(row);
@@ -240,7 +243,8 @@ function logPaidRegistration(data) {
     data.city || '',
     data.challenge || '',
     data.sourcePage || 'programs.html',
-    'Enrolled'
+    'Enrolled',
+    data.gender || ''
   ];
 
   sheet.appendRow(row);
@@ -441,6 +445,19 @@ function ensureTab(ss, tabName, headers) {
     // Auto-resize columns
     for (let i = 1; i <= headers.length; i++) {
       sheet.autoResizeColumn(i);
+    }
+  } else {
+    // Append any newly added trailing headers (e.g. 'Gender') to existing sheets without altering existing columns
+    for (let col = 1; col <= headers.length; col++) {
+      const cell = sheet.getRange(1, col);
+      if (!String(cell.getValue() || '').trim()) {
+        cell.setValue(headers[col - 1]);
+        cell.setFontWeight('bold');
+        cell.setBackground('#8B6F47');
+        cell.setFontColor('#FFFFFF');
+        cell.setHorizontalAlignment('center');
+        sheet.autoResizeColumn(col);
+      }
     }
   }
   return sheet;

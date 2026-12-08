@@ -281,7 +281,7 @@ src="https://www.facebook.com/tr?id=1365924428812836&ev=PageView&noscript=1"
         <table class="admin-table">
           <thead>
             <tr>
-              <th>ID</th><th>Date & Time</th><th>Full Name</th><th>WhatsApp / Phone</th>
+              <th>ID</th><th>Date & Time</th><th>Full Name</th><th>Gender</th><th>WhatsApp / Phone</th>
               <th>Email Address</th><th>City</th><th>Course / Event</th><th>Type</th>
               <th>Life Challenge / Note</th><th>Action</th>
             </tr>
@@ -594,7 +594,7 @@ function loadLeadsTable(leadsToRender) {
       document.getElementById('statPaid').textContent = allLeads.filter(l => (l.type || '').toLowerCase().includes('paid')).length;
 
       if (leads.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="10" style="text-align: center; padding: 3rem; color: #8C7A66;">No registrations recorded yet. Click <strong>"+ Add Sample Lead"</strong> above or submit the <a href="webinar-register.html" target="_blank" style="color: #D4AF37;">registration form</a> to test!</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="11" style="text-align: center; padding: 3rem; color: #8C7A66;">No registrations recorded yet. Click <strong>"+ Add Sample Lead"</strong> above or submit the <a href="webinar-register.html" target="_blank" style="color: #D4AF37;">registration form</a> to test!</td></tr>';
         return;
       }
       leads.forEach(function(lead) {
@@ -605,6 +605,7 @@ function loadLeadsTable(leadsToRender) {
         tr.innerHTML = '<td style="font-family: monospace; font-size: 0.8rem; color: #D4AF37;">' + escapeHtml(lead.id || 'REG-00') + '</td>'
           + '<td style="font-size: 0.8rem; color: #D4C4AD;">' + dateStr + '</td>'
           + '<td><strong>' + escapeHtml(lead.name || 'Anonymous') + '</strong></td>'
+          + '<td style="font-size: 0.84rem;">' + escapeHtml(lead.gender || '—') + '</td>'
           + '<td><a href="https://wa.me/' + cleanPhone + '" target="_blank" class="btn-wa-link" title="Open Chat on WhatsApp">💬 ' + escapeHtml(lead.phone || 'N/A') + '</a></td>'
           + '<td><a href="mailto:' + escapeHtml(lead.email || '') + '" style="color: #F5EDE3; text-decoration: underline;">' + escapeHtml(lead.email || 'N/A') + '</a></td>'
           + '<td>' + escapeHtml(lead.city || 'N/A') + '</td>'
@@ -658,9 +659,9 @@ function loadLeadsTable(leadsToRender) {
     function exportToCSV() {
       var leads = getLeads();
       if (leads.length === 0) { alert('No leads available to export.'); return; }
-      var csv = 'ID,Date,Full Name,WhatsApp Number,Email,City,Course,Type,Challenge,Status\n';
+      var csv = 'ID,Date,Full Name,Gender,WhatsApp Number,Email,City,Course,Type,Challenge,Status\n';
       leads.forEach(function(l) {
-        csv += ['"'+(l.id||'')+'"', '"'+(l.registeredAt ? new Date(l.registeredAt).toLocaleString() : '')+'"', '"'+(l.name||'').replace(/"/g,'""')+'"', '"'+(l.phone||'')+'"', '"'+(l.email||'')+'"', '"'+(l.city||'').replace(/"/g,'""')+'"', '"'+(l.course||'').replace(/"/g,'""')+'"', '"'+(l.type||'Free')+'"', '"'+(l.challenge||'').replace(/"/g,'""')+'"', '"'+(l.status||'Joined')+'"'].join(',') + '\n';
+        csv += ['"'+(l.id||'')+'"', '"'+(l.registeredAt ? new Date(l.registeredAt).toLocaleString() : '')+'"', '"'+(l.name||'').replace(/"/g,'""')+'"', '"'+(l.gender||'').replace(/"/g,'""')+'"', '"'+(l.phone||'')+'"', '"'+(l.email||'')+'"', '"'+(l.city||'').replace(/"/g,'""')+'"', '"'+(l.course||'').replace(/"/g,'""')+'"', '"'+(l.type||'Free')+'"', '"'+(l.challenge||'').replace(/"/g,'""')+'"', '"'+(l.status||'Joined')+'"'].join(',') + '\n';
       });
       var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
       var a = document.createElement('a');
